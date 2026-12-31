@@ -1,0 +1,12 @@
+Five Binary Qubit Measurements: Exact Vector Threshold and Optimizers in Lean 4
+Author of the five-setting contribution: Amos J. Maley
+
+Derived from Maximally incompatible dichotomic qubit measurements, by
+Ion Nechita and Monique Laurent, distributed under Apache-2.0.
+https://github.com/inechita/maximally-incompatible-dichotomic-qubit-measurements/tree/e199bf0aa60b2232de5bb1f2b813313bcf6ba0d6
+
+The inherited Lean modules are Basic, AtMostThree, FourVectors, SixVectors,
+FourAndSix, MainResults and CutSix/*.lean. The upstream license and the
+Lean and Mathlib pins have been retained. Amos J. Maley updated the overview
+in MainResults, the library imports and the audit to cover the five-setting
+result. The definitions and earlier proofs are unchanged.

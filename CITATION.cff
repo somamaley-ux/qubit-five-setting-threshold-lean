@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the software and its accompanying paper."
+type: software
+title: "Five Binary Qubit Measurements: Exact Vector Threshold and Optimizers in Lean 4"
+authors:
+  - family-names: Maley
+    given-names: "Amos J."
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/somamaley-ux/qubit-five-setting-threshold-lean"
+references:
+  - type: preprint
+    title: "Extremal Binary Qubit Measurements: Rigidity, Thresholds, and Cut Certificates"
+    authors:
+      - family-names: Maley
+        given-names: "Amos J."
+    doi: "10.5281/zenodo.25574378"
